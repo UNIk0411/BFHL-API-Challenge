@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFHL Hierarchy Explorer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>BFHL Hierarchy Explorer</h1>
+      <p>Enter edges in the format <code>A-&gt;B</code>. Use newline or comma separators.</p>
+      <textarea id="inputData" placeholder="A->B\nA->C\nB->D"></textarea>
+      <div class="actions">
+        <button id="submitBtn">Submit</button>
+      </div>
+      <div id="status" class="status"></div>
+      <div id="response" class="response"></div>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
